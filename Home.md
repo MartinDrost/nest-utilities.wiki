@@ -60,7 +60,6 @@ Extending your services with the `CrudService` will give you access to a set of 
 | Delete models by mongoose conditions                 | findAndDelete   |
 | Populate fields                                      | populate        |
 | Populate fields for list                             | populateList    |
-| Hook which is called before saving a model           | preSave         |
 | Hook which is called before creating a model         | onCreateRequest |
 | Hook which is called before executing a find request | onFindRequest   |
 | Hook which is called before updating a model         | onUpdateRequest |
