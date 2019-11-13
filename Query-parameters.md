@@ -1,5 +1,3 @@
-# Query parameters
-
 The following query parameters can be used on every `GET` request in the application.
 
 ## Populate parameter
