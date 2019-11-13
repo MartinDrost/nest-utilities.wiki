@@ -30,7 +30,7 @@ Extending your controllers with the `CrudController` will give you access to a s
 | Delete model    | DELETE | /:id         |
 
 ### Query parameters
-The aforementioned `CrudController` will also extend all generated `GET` methods with a set of query parameter actions. These actions will give applications requesting data from the API more options and will prevent having to write unnecessary custom endpoints.
+The aforementioned `CrudController` will also extend all generated `GET` methods with a set of query parameter actions. These actions will give applications requesting data from the API more options and will prevent having to write unnecessary custom endpoints. [Learn more](https://github.com/MartinDrost/nest-utilities/wiki/Query-parameters)
 
 |                    | key            | value        |
 | ------------------ | -------------- | ------------ |
