@@ -1,14 +1,14 @@
 Extending your controllers with the `CrudController` will give you access to a set of basic Restful endpoints.
 
-|                 | Method | URL          |
-| --------------- | ------ | ------------ |
-| Create model    | POST   | /            |
-| Get model by id | GET    | /:id         |
-| Get many by id  | GET    | /many/:ids   |
-| Get all         | GET    | /            |
-| Overwrite model | PUT    | /:id?        |
-| Merge model     | PATCH  | /:id?        |
-| Delete model    | DELETE | /:id         |
+|                 | Method | URL          | Response |
+| --------------- | ------ | ------------ | -------- |
+| Create model    | POST   | /            | Model    |
+| Get model by id | GET    | /:id         | Model    |
+| Get many by id  | GET    | /many/:ids   | Model[]  |
+| Get all         | GET    | /            | Model[]  |
+| Overwrite model | PUT    | /:id?        | Model    |
+| Merge model     | PATCH  | /:id?        | Model    |
+| Delete model    | DELETE | /:id         | Model    |
 
 
 ## Basic usage
