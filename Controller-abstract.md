@@ -81,7 +81,7 @@ export class UserController extends CrudController<IUserModel> {
 
   @Get('inactive')
   getInactive(@Req() request: INuRequest, @Query() query: IHttpOptions) {
-    const options: IMongoRequest = this.queryToOptions(query);
+    const options: INuOptions = this.queryToOptions(query);
     options.request = request;
 
     this.service.getInactive(options);
