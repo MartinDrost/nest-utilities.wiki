@@ -70,7 +70,7 @@ export class RolesGuard implements CanActivate {
 ```
 
 ## Query Parameters
-In order to allow [query parameter](https://github.com/MartinDrost/nest-utilities/wiki/Query-parameters) functionality in custom endpoints you will have to mold the received parameters into the correct format and forward it to the service. This can be easily achieved using the `toMongooseParams()` method as shown below.
+In order to allow [query parameter](https://github.com/MartinDrost/nest-utilities/wiki/Query-parameters) functionality in custom endpoints you will have to mold the received parameters into the correct format and forward it to the service. This can be easily achieved using the `queryToOptions()` method as shown below.
 
 ```Typescript
 @Controller('users')
@@ -81,7 +81,7 @@ export class UserController extends CrudController<IUserModel> {
 
   @Get('inactive')
   getInactive(@Req() request: INURequest, @Query() query: IHttpOptions) {
-    const options: IMongoRequest = this.toMongooseParams(query);
+    const options: IMongoRequest = this.queryToOptions(query);
     options.request = request;
 
     this.service.getInactive(options);
