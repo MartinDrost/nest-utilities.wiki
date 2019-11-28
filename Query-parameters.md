@@ -93,3 +93,27 @@ This parameter allows you to limit the response to only show the next _n_ number
 **Value** : An integer value which defines the maximum number of results you want returned.
 
 **Example** : `../beers?limit=5`
+
+<br>
+
+## Distinct parameter
+
+This parameter allows you to find the distinct values for a specified field. The returned models will each contain unique values for that field. When multiple models in the actual response would have the same value, the first encountered model will be chosen based on the `sort` attribute.
+
+**Key** : `distinct`
+
+**Value** : The field you want distinct values of.
+
+**Example** : `../beers?distinct=percentage`
+
+<br>
+
+## Random parameter
+
+This parameter allows you to randomize the order of the response data. This parameter holds priority over the `sort` parameter which means that the `sort` will be omitted when `random` is defined.
+
+**Key** : `random`
+
+**Value** : Inserting any value but `false` will enable the random order. Not defining the parameter of defining `false` will disable it.
+
+**Example** : `../beers?random`
