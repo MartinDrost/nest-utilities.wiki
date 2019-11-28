@@ -102,7 +102,7 @@ This parameter allows you to find the distinct values for a specified field. The
 
 **Key** : `distinct`
 
-**Value** : The field you want distinct values of.
+**Value** : The field of which you want the values to be distinct.
 
 **Example** : `../beers?distinct=percentage`
 
