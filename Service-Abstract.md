@@ -184,7 +184,7 @@ export class UserService extends CrudService<IUserModel> {
 
   async onCreateRequest(
     model: IUserModel,
-    request: INURequest,
+    request?: INuRequest,
   ): Promise<IUserModel> {
     // append a smiley to the user's name
     model.name += "😉";
@@ -201,9 +201,9 @@ export class UserService extends CrudService<IUserModel> {
 export class UserService extends CrudService<IUserModel> {
   ...
 
-  async onFindRequest(request: INURequest): Promise<IUserModel> {
+  async onFindRequest(request?: INuRequest): Promise<IMongoConditions> {
     // don't allow admins to be found
-    return [{ $ne: { role: Role.ADMIN } }];
+    return { role: { $ne: Role.ADMIN } };
   }
 }
 ```
@@ -217,7 +217,7 @@ export class UserService extends CrudService<IUserModel> {
 
   async onUpdateRequest(
     model: Partial<IUserModel>,
-    request: INURequest,
+    request?: INuRequest,
   ): Promise<IUserModel> {
     // append a smiley to the user's name if not present
     if(!model.name.includes("😉")) {
@@ -238,7 +238,7 @@ export class UserService extends CrudService<IUserModel> {
 
   async onDeleteRequest(
     model: IUserModel,
-    request: INURequest,
+    request?: INuRequest,
   ): Promise<void> {
     // don't allow admins to be deleted
     if(model.role === Role.ADMIN) {
