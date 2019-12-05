@@ -18,9 +18,9 @@ This parameter allows you to filter the response data on one or more fields on s
 
 **Key** : `filter[:field]`
 
-**Value** : The value you want the field defined in the key to be filtered on. If the schema type of the field is defined as a string, the filter will check if the given value is a part of the field value (case insensitive).
+**Value** : The value you want the field defined in the key to be filtered on. If the schema type of the field is defined as a string, the filter will check if the given value is a part of the field value (case insensitive). Prepending the value with an `!` will only return results where the values do not match.
 
-**Example** : `../beers?filter[name]=uinnes&filter[percentage]=5`
+**Example** : `../beers?filter[name]=uinnes&filter[percentage]=!5`
 
 <br>
 
